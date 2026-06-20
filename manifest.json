@@ -1,0 +1,10 @@
+{
+  "name": "TalkTrack",
+  "short_name": "TalkTrack",
+  "description": "Track speaking time for up to 8 participants",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF5E6",
+  "theme_color": "#6C5CE7",
+  "orientation": "any"
+}
